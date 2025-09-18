@@ -1,0 +1,87 @@
+body{
+   
+    display: flex;
+    width: 98vw;
+    height: 97vh;
+    justify-content: center;
+    align-items: center;
+   background-color: #f7f4f4;
+}
+.conatainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0px 150px;
+    gap: 60px;
+}
+.done{
+    display: flex;
+    gap: 5px;
+}
+.img{
+    width: 100px;
+    display: flex;
+    padding: 0px;
+  
+}
+.google{
+    float: right;
+}
+
+.img p{
+    margin-left: 10px;
+}
+.child-box2 .p{
+    color: gray;
+    position: relative;
+    bottom: 10px;
+}
+.one{
+ 
+    background-color: #ffffff;
+    padding: 10px 50px;
+    width: 300px;
+    border-radius: 10px;
+}
+.meta {
+    margin-top: 100px;
+    float: left;
+}
+.child-box1 p{
+    font-size: 20px;
+}
+.done p{
+    font-size: 13px;
+}
+.star{
+    background-color: rgba(225, 192, 7, 0.84);
+    display: inline-block;
+    padding: 10px;
+    border-radius: 50px;
+    position: relative;
+    top: 20px;
+}
+.child-box1 p {
+    color: gray;
+}
+@media all and (max-width:1000px){
+    *{
+        padding: 0px 2px;
+    }
+    .conatainer{
+        display: flex;
+        flex-direction: column;
+        margin-top: 250px;
+        gap: 50px;
+        margin:250px 100px 0px 100px;
+    }
+    .one{
+        width: 250px;
+        position:relative;
+        right: 50px;
+    }
+   .meta{
+    margin-left: 80px;
+    position: relative;
+    bottom: 50px;
+   }
+}
